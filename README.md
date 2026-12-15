@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub release](https://img.shields.io/github/release/byvfx/go-notion-md-sync.svg)](https://github.com/byvfx/go-notion-md-sync/releases)
 [![Go Version](https://img.shields.io/badge/Go-%3E%3D%201.23-blue)](https://golang.org)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20notion--md--sync-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/byvfx)
 
 A command-line tool that syncs a folder of Markdown files with a tree of Notion pages, in either direction.
 
